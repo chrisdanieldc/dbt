@@ -6,6 +6,12 @@ __pycache__/
 *.duckdb
 *.duckdb.wal
 .user.yml
+
+# Editor and operating system files
+.DS_Store
+.idea/
+.vscode/
+
 # Secrets: never commit these
 .env
 profiles.yml
