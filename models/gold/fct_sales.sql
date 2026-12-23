@@ -23,6 +23,7 @@ select
     -- Details of the sale
     sales.sale_status,
     sales.sales_channel,
+    sales.payment_method,
     holidays.holiday_name,
     holidays.holiday_name is not null as is_holiday,
 
