@@ -44,6 +44,13 @@ models:
       - name: list_price
         description: Normal price before any discount.
         data_tests: [not_null, not_negative]
+      - name: price_band
+        description: budget is under 50, standard is under 250, and premium is the rest.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [budget, standard, premium]
 
   - name: dim_date
     description: Date dimension. One row per day.
