@@ -67,6 +67,12 @@ models:
       - name: month_number
         description: Month, 1 to 12.
         data_tests: [not_null]
+      - name: month_name
+        description: Month name in English.
+        data_tests: [not_null]
+      - name: month_start
+        description: First day of the month. Use it to group days by month.
+        data_tests: [not_null]
       - name: weekday_number
         description: 1 is Monday and 7 is Sunday.
         data_tests: [not_null]
