@@ -1,0 +1,10 @@
+snapshots:
+  - name: customers_snapshot
+    description: >
+      History of customer details (slowly changing dimension, type 2). When a customer changes,
+      the old row is closed with an end date (dbt_valid_to) and a new row is added.
+    relation: ref('silver_customers')
+    config:
+      unique_key: customer_id
+      strategy: timestamp
+      updated_at: updated_at

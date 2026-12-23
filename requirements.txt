@@ -1,0 +1,6 @@
+dbt-core>=1.12,<1.13
+dbt-databricks>=1.13,<1.14
+dbt-duckdb>=1.12,<1.13
+pandas>=2.2
+# Used by the Python model silver_sale_holidays. Keep in step with the version in that model.
+holidays==0.111

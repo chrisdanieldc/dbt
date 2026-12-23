@@ -1,0 +1,141 @@
+version: 2
+
+models:
+  - name: silver_customers
+    description: Clean customers, one row each, newest details only.
+    columns:
+      - name: customer_id
+        description: Customer key.
+        data_tests: [unique, not_null]
+      - name: first_name
+        description: First name.
+        data_tests: [not_null]
+      - name: last_name
+        description: Last name.
+        data_tests: [not_null]
+      - name: email
+        description: Email in lower case.
+        data_tests: [unique, not_null]
+      - name: country_code
+        description: Two-letter country code. Empty if the raw spelling is not in the list, which fails the test.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [US, GB, DE, CA]
+      - name: city
+        description: Current city.
+        data_tests: [not_null]
+      - name: segment
+        description: Type of customer.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [consumer, business]
+      - name: signup_date
+        description: Day the customer signed up.
+        data_tests: [not_null]
+      - name: updated_at
+        description: When the customer last changed.
+        data_tests: [not_null]
+
+  - name: silver_products
+    description: Clean products, one row each.
+    columns:
+      - name: product_id
+        description: Product key.
+        data_tests: [unique, not_null]
+      - name: product_name
+        description: Product name.
+        data_tests: [not_null]
+      - name: category
+        description: Product category.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [electronics, furniture, stationery]
+      - name: list_price
+        description: Normal price before any discount.
+        data_tests: [not_null, not_negative]
+
+  - name: silver_sales
+    description: Clean sales, one row each. Incremental, so each run merges only new or changed sales.
+    columns:
+      - name: sale_id
+        description: Sale key.
+        data_tests: [unique, not_null]
+      - name: customer_id
+        description: Customer who bought.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('silver_customers')
+                field: customer_id
+      - name: sale_date
+        description: Day of the sale.
+        data_tests: [not_null]
+      - name: sale_status
+        description: Where the sale stands.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [pending, completed, cancelled]
+      - name: sales_channel
+        description: Where it was sold.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [online, store]
+      - name: updated_at
+        description: When the sale last changed. Used to find new and changed rows.
+        data_tests: [not_null]
+
+  - name: silver_sale_items
+    description: Links sales to products. One row per product in a sale.
+    columns:
+      - name: sale_item_id
+        description: Sale item key.
+        data_tests: [unique, not_null]
+      - name: sale_id
+        description: Sale this item belongs to.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('silver_sales')
+                field: sale_id
+      - name: product_id
+        description: Product that was sold.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('silver_products')
+                field: product_id
+      - name: quantity
+        description: Number of units.
+        data_tests: [not_null, not_negative]
+      - name: unit_price
+        description: Price of one unit when sold.
+        data_tests: [not_null, not_negative]
+      - name: discount_pct
+        description: Discount in percent.
+        data_tests: [not_null, not_negative]
+
+  - name: silver_sale_holidays
+    description: Python model. Public holidays on days that had a sale, one row per day and country.
+    columns:
+      - name: sale_date
+        description: Day of the holiday.
+        data_tests: [not_null]
+      - name: country_code
+        description: Country that has the holiday.
+        data_tests: [not_null]
+      - name: holiday_name
+        description: Name of the holiday.
+        data_tests: [not_null]

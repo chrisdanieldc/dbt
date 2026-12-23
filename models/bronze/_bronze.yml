@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: bronze_customers
+    description: Unchanged copy of raw_customers. Can hold several versions of one customer.
+    columns:
+      - name: customer_id
+        description: Key as received, stored as text.
+        data_tests: [not_null]
+      - name: source_table
+        description: Name of the raw table the row came from.
+      - name: bronze_loaded_at
+        description: When dbt loaded the row.
+        data_tests: [not_null]
+
+  - name: bronze_products
+    description: Unchanged copy of raw_products. One row per product.
+    columns:
+      - name: product_id
+        description: Key as received, stored as text.
+        data_tests: [not_null]
+      - name: source_table
+        description: Name of the raw table the row came from.
+      - name: bronze_loaded_at
+        description: When dbt loaded the row.
+        data_tests: [not_null]
+
+  - name: bronze_sales
+    description: Unchanged copy of raw_sales. Can hold duplicates and several versions of one sale.
+    columns:
+      - name: sale_id
+        description: Key as received, stored as text.
+        data_tests: [not_null]
+      - name: source_table
+        description: Name of the raw table the row came from.
+      - name: bronze_loaded_at
+        description: When dbt loaded the row.
+        data_tests: [not_null]
+
+  - name: bronze_sale_items
+    description: Unchanged copy of raw_sale_items. One row per product in a sale.
+    columns:
+      - name: sale_item_id
+        description: Key as received, stored as text.
+        data_tests: [not_null]
+      - name: source_table
+        description: Name of the raw table the row came from.
+      - name: bronze_loaded_at
+        description: When dbt loaded the row.
+        data_tests: [not_null]

@@ -1,0 +1,11 @@
+target/
+dbt_packages/
+logs/
+.venv/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+.user.yml
+# Secrets: never commit these
+.env
+profiles.yml

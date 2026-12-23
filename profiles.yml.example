@@ -1,0 +1,20 @@
+# Copy to profiles.yml. It holds no secrets: the Databricks values come from environment variables.
+sales_medallion:
+  target: local
+  outputs:
+    # Runs on your own computer in a DuckDB file. No account needed. Also used by the GitHub checks.
+    local:
+      type: duckdb
+      path: sales_medallion.duckdb
+      schema: dbt_dev
+      threads: 4
+
+    # Runs on Databricks: dbt build --target databricks
+    databricks:
+      type: databricks
+      catalog: "{{ env_var('DBX_CATALOG', 'workspace') }}"
+      schema: "{{ env_var('DBX_SCHEMA', 'dbt_dev') }}"
+      host: "{{ env_var('DBX_HOST', '') }}"
+      http_path: "{{ env_var('DBX_HTTP_PATH', '') }}"
+      token: "{{ env_var('DBX_TOKEN', '') }}"
+      threads: 4

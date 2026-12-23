@@ -1,0 +1,30 @@
+version: 2
+
+seeds:
+  - name: raw_customers
+    description: Dummy customers. Messy on purpose.
+    columns:
+      - name: customer_id
+        description: Customer key.
+        data_tests: [not_null]
+
+  - name: raw_products
+    description: Dummy products.
+    columns:
+      - name: product_id
+        description: Product key.
+        data_tests: [not_null]
+
+  - name: raw_sales
+    description: Dummy sales, with some duplicates.
+    columns:
+      - name: sale_id
+        description: Sale key.
+        data_tests: [not_null]
+
+  - name: raw_sale_items
+    description: Dummy link table between sales and products.
+    columns:
+      - name: sale_item_id
+        description: Sale item key.
+        data_tests: [not_null]

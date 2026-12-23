@@ -1,0 +1,147 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: Customer dimension. One row per customer.
+    columns:
+      - name: customer_id
+        description: Customer key.
+        data_tests: [unique, not_null]
+      - name: full_name
+        description: First and last name.
+        data_tests: [not_null]
+      - name: email
+        description: Email in lower case.
+        data_tests: [not_null]
+      - name: country_code
+        description: Two-letter country code.
+        data_tests: [not_null]
+      - name: city
+        description: Current city. Older cities are in customers_snapshot.
+        data_tests: [not_null]
+      - name: segment
+        description: consumer or business.
+        data_tests: [not_null]
+      - name: signup_date
+        description: Day the customer signed up.
+        data_tests: [not_null]
+
+  - name: dim_products
+    description: Product dimension. One row per product.
+    columns:
+      - name: product_id
+        description: Product key.
+        data_tests: [unique, not_null]
+      - name: product_name
+        description: Product name.
+        data_tests: [not_null]
+      - name: category
+        description: Product category.
+        data_tests: [not_null]
+      - name: list_price
+        description: Normal price before any discount.
+        data_tests: [not_null, not_negative]
+
+  - name: dim_date
+    description: Date dimension. One row per day.
+    columns:
+      - name: date_day
+        description: The day. Key of this table.
+        data_tests: [unique, not_null]
+      - name: year_number
+        description: Year.
+        data_tests: [not_null]
+      - name: quarter_number
+        description: Quarter, 1 to 4.
+        data_tests: [not_null]
+      - name: month_number
+        description: Month, 1 to 12.
+        data_tests: [not_null]
+      - name: weekday_number
+        description: 1 is Monday and 7 is Sunday.
+        data_tests: [not_null]
+      - name: is_weekend
+        description: True on Saturday and Sunday.
+        data_tests: [not_null]
+
+  - name: fct_sales
+    description: Sales fact table. One row per product in a sale.
+    columns:
+      - name: sale_item_id
+        description: Key of this table.
+        data_tests: [unique, not_null]
+      - name: sale_id
+        description: Sale the row belongs to. Repeats when a sale has several products.
+        data_tests: [not_null]
+      - name: customer_id
+        description: Joins to dim_customers.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_id
+      - name: product_id
+        description: Joins to dim_products.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: sale_date
+        description: Joins to dim_date.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: sale_status
+        description: pending, completed or cancelled.
+        data_tests: [not_null]
+      - name: sales_channel
+        description: online or store.
+        data_tests: [not_null]
+      - name: holiday_name
+        description: Public holiday in the customer's country on that day. Empty on a normal day.
+      - name: is_holiday
+        description: True when the sale was on a public holiday.
+        data_tests: [not_null]
+      - name: quantity
+        description: Number of units.
+        data_tests: [not_null, not_negative]
+      - name: unit_price
+        description: Price of one unit when sold.
+        data_tests: [not_null, not_negative]
+      - name: gross_amount
+        description: quantity x unit_price.
+        data_tests: [not_null, not_negative]
+      - name: discount_amount
+        description: Money taken off by the discount.
+        data_tests: [not_null, not_negative]
+      - name: net_amount
+        description: gross_amount minus discount_amount. A sale cannot be negative.
+        data_tests: [not_null, not_negative]
+
+  - name: agg_monthly_sales
+    description: Completed sales per month. The category columns are written by a Jinja loop.
+    columns:
+      - name: sale_month
+        description: First day of the month.
+        data_tests: [unique, not_null]
+      - name: sales_count
+        description: Number of completed sales.
+        data_tests: [not_null, not_negative]
+      - name: total_revenue
+        description: Sum of net_amount.
+        data_tests: [not_null, not_negative]
+      - name: electronics_revenue
+        description: Revenue from electronics.
+        data_tests: [not_null, not_negative]
+      - name: furniture_revenue
+        description: Revenue from furniture.
+        data_tests: [not_null, not_negative]
+      - name: stationery_revenue
+        description: Revenue from stationery.
+        data_tests: [not_null, not_negative]

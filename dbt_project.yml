@@ -1,0 +1,52 @@
+name: sales_medallion
+version: "1.0.0"
+config-version: 2
+profile: sales_medallion
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+clean-targets: [target, dbt_packages]
+
+vars:
+  # dim_date has one row for every day from start (included) to end (not included).
+  date_start: "2025-01-01"
+  date_end: "2027-01-01"
+  # silver_sales re-reads this many days before its newest row, to catch late rows.
+  lookback_days: 3
+
+# Each layer gets its own schema, for example dbt_dev_bronze, dbt_dev_silver, dbt_dev_gold.
+# The materialization is set in a config() block at the top of each model.
+models:
+  sales_medallion:
+    bronze:
+      +schema: bronze
+    silver:
+      +schema: silver
+    gold:
+      +schema: gold
+
+snapshots:
+  sales_medallion:
+    +schema: snapshots
+
+# Raw data arrives as plain text. The silver layer is where real types are set.
+seeds:
+  sales_medallion:
+    +schema: raw
+    raw_customers:
+      +column_types:
+        {customer_id: string, first_name: string, last_name: string, email: string, country: string,
+         city: string, segment: string, signup_date: string, updated_at: string}
+    raw_products:
+      +column_types: {product_id: string, product_name: string, category: string, list_price: string}
+    raw_sales:
+      +column_types:
+        {sale_id: string, customer_id: string, sale_date: string, status: string,
+         sales_channel: string, updated_at: string}
+    raw_sale_items:
+      +column_types:
+        {sale_item_id: string, sale_id: string, product_id: string, quantity: string,
+         unit_price: string, discount_pct: string}
