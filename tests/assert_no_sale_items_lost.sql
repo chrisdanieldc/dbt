@@ -1,8 +1,10 @@
--- Every sale item in silver must reach the fact table exactly once.
--- This fails if a join in fct_sales drops or repeats rows.
+-- Every sale item in silver must reach the fact table. This lists the ones that did not,
+-- which happens if a join in fct_sales finds no match. Repeats are caught by the unique test
+-- on fct_sales.sale_item_id.
 select
-    silver.item_count as silver_items,
-    gold.item_count as gold_items
-from (select count(*) as item_count from {{ ref('silver_sale_items') }}) as silver
-cross join (select count(*) as item_count from {{ ref('fct_sales') }}) as gold
-where silver.item_count <> gold.item_count
+    silver.sale_item_id,
+    silver.sale_id
+from {{ ref('silver_sale_items') }} as silver
+left join {{ ref('fct_sales') }} as gold
+    on silver.sale_item_id = gold.sale_item_id
+where gold.sale_item_id is null
