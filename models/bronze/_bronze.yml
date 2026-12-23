@@ -12,6 +12,9 @@ models:
       - name: bronze_loaded_at
         description: When dbt loaded the row.
         data_tests: [not_null]
+      - name: bronze_run_id
+        description: Id of the dbt run that loaded the row. The same id is in the dbt logs.
+        data_tests: [not_null]
 
   - name: bronze_products
     description: Unchanged copy of raw_products. One row per product.
@@ -23,6 +26,9 @@ models:
         description: Name of the raw table the row came from.
       - name: bronze_loaded_at
         description: When dbt loaded the row.
+        data_tests: [not_null]
+      - name: bronze_run_id
+        description: Id of the dbt run that loaded the row. The same id is in the dbt logs.
         data_tests: [not_null]
 
   - name: bronze_sales
@@ -36,6 +42,9 @@ models:
       - name: bronze_loaded_at
         description: When dbt loaded the row.
         data_tests: [not_null]
+      - name: bronze_run_id
+        description: Id of the dbt run that loaded the row. The same id is in the dbt logs.
+        data_tests: [not_null]
 
   - name: bronze_sale_items
     description: Unchanged copy of raw_sale_items. One row per product in a sale.
@@ -47,4 +56,7 @@ models:
         description: Name of the raw table the row came from.
       - name: bronze_loaded_at
         description: When dbt loaded the row.
+        data_tests: [not_null]
+      - name: bronze_run_id
+        description: Id of the dbt run that loaded the row. The same id is in the dbt logs.
         data_tests: [not_null]
