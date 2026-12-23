@@ -152,6 +152,12 @@ models:
       - name: sales_count
         description: Number of completed sales.
         data_tests: [not_null, not_negative]
+      - name: units_sold
+        description: Number of units in completed sales.
+        data_tests: [not_null, not_negative]
+      - name: average_sale_value
+        description: total_revenue divided by sales_count.
+        data_tests: [not_null, not_negative]
       - name: total_revenue
         description: Sum of net_amount.
         data_tests: [not_null, not_negative]
