@@ -9,6 +9,7 @@ select
     count(distinct sales.sale_id) as sales_count,
     sum(sales.quantity) as units_sold,
     sum(sales.net_amount) as total_revenue,
+    cast(sum(sales.net_amount) / count(distinct sales.sale_id) as decimal(12, 2)) as average_sale_value,
     {% for category in categories %}
     sum(case when products.category = '{{ category }}' then sales.net_amount else 0 end)
         as {{ category }}_revenue{% if not loop.last %},{% endif %}
