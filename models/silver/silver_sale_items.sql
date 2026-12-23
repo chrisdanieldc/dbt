@@ -1,7 +1,8 @@
 {{ config(materialized='table') }}
 
 -- Links sales to products: one sale can have many products, and one product many sales.
-select
+-- distinct removes exact repeats, so a file sent twice does not double the revenue.
+select distinct
     cast(sale_item_id as int) as sale_item_id,
     cast(sale_id as int) as sale_id,
     cast(product_id as int) as product_id,
