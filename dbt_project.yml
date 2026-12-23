@@ -22,6 +22,8 @@ vars:
 # The materialization is set in a config() block at the top of each model.
 models:
   sales_medallion:
+    # Shows the descriptions from the .yml files in the Databricks catalog
+    +persist_docs: {relation: true, columns: true}
     bronze:
       +schema: bronze
       +tags: bronze
