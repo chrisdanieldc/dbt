@@ -2,7 +2,8 @@
     config(
         materialized='incremental',
         incremental_strategy='merge',
-        unique_key='sale_id'
+        unique_key='sale_id',
+        on_schema_change='append_new_columns'
     )
 }}
 
