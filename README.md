@@ -108,6 +108,25 @@ To start again, run `dbt build --full-refresh`. The snapshot keeps its history, 
 
 On Databricks, add `--target databricks` to each of these commands.
 
+## Questions the gold tables answer
+
+```sql
+-- Which countries bring in the most revenue?
+select customers.country_name, sum(sales.net_amount) as revenue
+from dbt_dev_gold.fct_sales as sales
+inner join dbt_dev_gold.dim_customers as customers on sales.customer_id = customers.customer_id
+where sales.sale_status = 'completed'
+group by customers.country_name
+order by revenue desc;
+
+-- Do premium products sell better online or in the store?
+select sales.sales_channel, sum(sales.quantity) as units
+from dbt_dev_gold.fct_sales as sales
+inner join dbt_dev_gold.dim_products as products on sales.product_id = products.product_id
+where products.price_band = 'premium' and sales.sale_status = 'completed'
+group by sales.sales_channel;
+```
+
 ## Where to find each dbt feature
 
 | Feature | File |
