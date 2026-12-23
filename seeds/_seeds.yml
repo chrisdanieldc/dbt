@@ -21,6 +21,13 @@ seeds:
       - name: sale_id
         description: Sale key.
         data_tests: [not_null]
+      - name: customer_id
+        description: Customer who bought.
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('raw_customers')
+                field: customer_id
 
   - name: raw_sale_items
     description: Dummy link table between sales and products.
