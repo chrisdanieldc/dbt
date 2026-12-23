@@ -77,6 +77,8 @@ cp profiles.yml.example profiles.yml
 dbt build        # loads the CSV files, builds every table and runs every test
 ```
 
+To build one layer only, use its tag: `dbt build --select tag:silver`
+
 To see the tables and their descriptions in a browser: `dbt docs generate && dbt docs serve`
 
 ## Run it on Databricks
