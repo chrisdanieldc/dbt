@@ -17,6 +17,7 @@ with cleaned as (
         cast(sale_date as date) as sale_date,
         lower(trim(status)) as sale_status,
         lower(trim(sales_channel)) as sales_channel,
+        lower(trim(payment_method)) as payment_method,
         cast(updated_at as timestamp) as updated_at
     from {{ ref('bronze_sales') }}
 
@@ -49,6 +50,7 @@ select
     sale_date,
     sale_status,
     sales_channel,
+    payment_method,
     updated_at
 from numbered
 where row_num = 1
