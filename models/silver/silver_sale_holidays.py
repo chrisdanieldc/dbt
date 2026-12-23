@@ -4,14 +4,21 @@ This is a Python model because the `holidays` package already knows the public h
 many countries. Doing the same in SQL would mean typing in every holiday by hand.
 """
 
+from functools import lru_cache
+
 import holidays
 import pandas as pd
 
 
+@lru_cache
+def get_calendar(country_code):
+    """Return the holiday calendar of a country. lru_cache remembers it for the next call."""
+    return holidays.country_holidays(country_code)
+
+
 def get_holiday_name(sale_date, country_code):
     """Return the holiday name, or None on a normal day."""
-    calendar = holidays.country_holidays(country_code, years=sale_date.year)
-    return calendar.get(sale_date)
+    return get_calendar(country_code).get(sale_date)
 
 
 def to_pandas(table):
