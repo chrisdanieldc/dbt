@@ -7,6 +7,7 @@
 select
     cast(date_trunc('month', sales.sale_date) as date) as sale_month,
     count(distinct sales.sale_id) as sales_count,
+    sum(sales.quantity) as units_sold,
     sum(sales.net_amount) as total_revenue,
     {% for category in categories %}
     sum(case when products.category = '{{ category }}' then sales.net_amount else 0 end)
