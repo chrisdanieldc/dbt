@@ -119,6 +119,9 @@ models:
       - name: sales_channel
         description: online or store.
         data_tests: [not_null]
+      - name: payment_method
+        description: card, paypal or gift_card.
+        data_tests: [not_null]
       - name: holiday_name
         description: Public holiday in the customer's country on that day. Empty on a normal day.
       - name: is_holiday
