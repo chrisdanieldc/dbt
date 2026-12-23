@@ -8,3 +8,5 @@ snapshots:
       unique_key: customer_id
       strategy: timestamp
       updated_at: updated_at
+      # If a customer disappears from silver, their last row gets an end date.
+      hard_deletes: invalidate
