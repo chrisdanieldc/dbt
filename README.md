@@ -132,11 +132,12 @@ group by sales.sales_channel;
 | Feature | File |
 |---|---|
 | Table set through `config()` | every dimension and fact table in `models/gold/` |
-| Jinja `for` loop and `if` | `models/gold/agg_monthly_sales.sql` |
+| Jinja `for` loop and `if` | `models/gold/agg_monthly_sales.sql`, and a loop in `models/gold/dim_date.sql` |
 | Python function and PyPI package (`holidays`) | `models/silver/silver_sale_holidays.py` |
 | Incremental model with merge | `models/silver/silver_sales.sql` |
 | Snapshot (type 2 history) | `snapshots/customers_snapshot.yml` |
 | Reusable macros | `macros/` |
+| Different SQL per database with `adapter.dispatch` | `macros/iso_weekday.sql` |
 | Tests and descriptions | the `.yml` file in each model folder, and `tests/` |
 | Automatic checks on GitHub | `.github/workflows/dbt_checks.yml` |
 
