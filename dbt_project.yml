@@ -24,10 +24,13 @@ models:
   sales_medallion:
     bronze:
       +schema: bronze
+      +tags: bronze
     silver:
       +schema: silver
+      +tags: silver
     gold:
       +schema: gold
+      +tags: gold
 
 snapshots:
   sales_medallion:
