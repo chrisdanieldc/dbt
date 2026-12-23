@@ -9,9 +9,9 @@ with cleaned as (
         {{ proper_case('last_name') }} as last_name,
         lower(trim(email)) as email,
         case
-            when lower(trim(country)) in ('us', 'usa', 'united states') then 'US'
+            when lower(trim(country)) in ('us', 'u.s.', 'usa', 'united states') then 'US'
             when lower(trim(country)) in ('gb', 'uk', 'united kingdom') then 'GB'
-            when lower(trim(country)) in ('de', 'germany') then 'DE'
+            when lower(trim(country)) in ('de', 'germany', 'deutschland') then 'DE'
             when lower(trim(country)) in ('ca', 'canada') then 'CA'
         end as country_code,
         trim(city) as city,
