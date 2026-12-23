@@ -125,8 +125,12 @@ models:
                 to: ref('silver_products')
                 field: product_id
       - name: quantity
-        description: Number of units.
-        data_tests: [not_null, not_negative]
+        description: Number of units. Zero is not allowed.
+        data_tests:
+          - not_null
+          - not_negative:
+              arguments:
+                allow_zero: false
       - name: unit_price
         description: Price of one unit when sold.
         data_tests: [not_null, not_negative]
