@@ -35,6 +35,8 @@ PRODUCTS = [
     ("Bookshelf", "furniture", 145.00), ("Desk Lamp", "furniture", 39.90),
     ("Notebook", "stationery", 4.50), ("Pen Set", "stationery", 12.00),
     ("Planner", "stationery", 18.00), ("Backpack", "stationery", 65.00),
+    ("Keyboard", "electronics", 79.00), ("Filing Cabinet", "furniture", 175.00),
+    ("Marker Set", "stationery", 9.50),
 ]
 
 
