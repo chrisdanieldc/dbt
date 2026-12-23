@@ -83,7 +83,8 @@ def make_sales(count=600):
         if sale_id == count:  # simulate_new_day completes this sale
             status = "pending"
         updated_at = datetime.combine(sale_date, datetime.min.time()) + timedelta(hours=rng.randrange(24))
-        sale = [sale_id, rng.randint(1, CUSTOMER_COUNT), sale_date, status, rng.choice(["online", "store"]), updated_at]
+        sale = [sale_id, rng.randint(1, CUSTOMER_COUNT), sale_date, status, rng.choice(["online", "store"]),
+                rng.choice(["card", "Card", "paypal", "gift_card"]), updated_at]
         sales.append(sale)
         if sale_id % 50 == 0:  # exact duplicate, as if the file was sent twice
             sales.append(sale)
@@ -101,6 +102,7 @@ if __name__ == "__main__":
     write_csv("raw_customers", ["customer_id", "first_name", "last_name", "email", "country", "city",
                                 "segment", "signup_date", "updated_at"], make_customers())
     write_csv("raw_products", ["product_id", "product_name", "category", "list_price"], products)
-    write_csv("raw_sales", ["sale_id", "customer_id", "sale_date", "status", "sales_channel", "updated_at"], sales)
+    write_csv("raw_sales", ["sale_id", "customer_id", "sale_date", "status", "sales_channel",
+                            "payment_method", "updated_at"], sales)
     write_csv("raw_sale_items", ["sale_item_id", "sale_id", "product_id", "quantity", "unit_price",
                                  "discount_pct"], items)
