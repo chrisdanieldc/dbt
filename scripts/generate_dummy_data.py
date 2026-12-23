@@ -14,6 +14,7 @@ from pathlib import Path
 SEEDS = Path(__file__).resolve().parent.parent / "seeds"
 rng = random.Random(42)  # a fixed seed gives the same data on every run
 
+CUSTOMER_COUNT = 120
 FIRST_NAMES = ["Emma", "Liam", "Sofia", "Noah", "Mia", "Lucas", "Zoe", "Omar", "Ava", "Ravi"]
 LAST_NAMES = ["Smith", "Garcia", "Muller", "Brown", "Rossi", "Khan", "Martin", "Lee", "Silva", "Jones"]
 CITIES = {
@@ -23,9 +24,9 @@ CITIES = {
     "CA": ["Toronto", "Vancouver"],
 }
 COUNTRY_SPELLINGS = {
-    "US": ["US", "usa", "United States"],
+    "US": ["US", "usa", "U.S.", "United States"],
     "GB": ["GB", "uk", "United Kingdom"],
-    "DE": ["DE", "Germany"],
+    "DE": ["DE", "Germany", "Deutschland"],
     "CA": ["CA", "canada "],
 }
 PRODUCTS = [
@@ -48,7 +49,7 @@ def write_csv(name, header, rows):
     print(f"{name}: {len(rows)} rows")
 
 
-def make_customers(count=100):
+def make_customers(count=CUSTOMER_COUNT):
     rows = []
     for customer_id in range(1, count + 1):
         first, last = rng.choice(FIRST_NAMES), rng.choice(LAST_NAMES)
@@ -82,7 +83,7 @@ def make_sales(count=600):
         if sale_id == count:  # simulate_new_day completes this sale
             status = "pending"
         updated_at = datetime.combine(sale_date, datetime.min.time()) + timedelta(hours=rng.randrange(24))
-        sale = [sale_id, rng.randint(1, 100), sale_date, status, rng.choice(["online", "store"]), updated_at]
+        sale = [sale_id, rng.randint(1, CUSTOMER_COUNT), sale_date, status, rng.choice(["online", "store"]), updated_at]
         sales.append(sale)
         if sale_id % 50 == 0:  # exact duplicate, as if the file was sent twice
             sales.append(sale)
