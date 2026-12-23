@@ -23,6 +23,7 @@ select
     cast(extract(year from date_day) as int) as year_number,
     cast(extract(quarter from date_day) as int) as quarter_number,
     cast(extract(month from date_day) as int) as month_number,
+    cast(date_trunc('month', date_day) as date) as month_start,
     cast({{ iso_weekday('date_day') }} as int) as weekday_number,
     {{ iso_weekday('date_day') }} in (6, 7) as is_weekend
 from typed
