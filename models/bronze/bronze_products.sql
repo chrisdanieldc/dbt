@@ -4,5 +4,6 @@
 select
     *,
     'raw_products' as source_table,
-    {{ dbt.current_timestamp() }} as bronze_loaded_at
+    {{ dbt.current_timestamp() }} as bronze_loaded_at,
+    '{{ invocation_id }}' as bronze_run_id
 from {{ ref('raw_products') }}
