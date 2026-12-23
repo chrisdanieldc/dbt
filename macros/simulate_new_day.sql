@@ -11,16 +11,20 @@
 #}
 {% macro simulate_new_day() %}
     {% do run_query("insert into " ~ ref('raw_sales') ~ "
+        (sale_id, customer_id, sale_date, status, sales_channel, updated_at)
         values ('601', '1', '2026-01-02', 'completed', 'online', '2026-01-02 10:00:00')") %}
 
     {% do run_query("insert into " ~ ref('raw_sale_items') ~ "
+        (sale_item_id, sale_id, product_id, quantity, unit_price, discount_pct)
         values ('100001', '601', '1', '1', '899.00', '0')") %}
 
     {% do run_query("insert into " ~ ref('raw_sales') ~ "
+        (sale_id, customer_id, sale_date, status, sales_channel, updated_at)
         select distinct sale_id, customer_id, sale_date, 'completed', sales_channel, '2026-01-02 11:00:00'
         from " ~ ref('raw_sales') ~ " where sale_id = '600'") %}
 
     {% do run_query("insert into " ~ ref('raw_customers') ~ "
+        (customer_id, first_name, last_name, email, country, city, segment, signup_date, updated_at)
         select customer_id, first_name, last_name, email, country, 'Springfield', segment, signup_date,
                '2026-01-02 12:00:00'
         from " ~ ref('raw_customers') ~ " where customer_id = '1'") %}
