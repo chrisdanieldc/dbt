@@ -1,5 +1,7 @@
 # Sales medallion: a dbt project on Databricks
 
+[![dbt checks](https://github.com/chrisdanieldc/dbt/actions/workflows/dbt_checks.yml/badge.svg)](https://github.com/chrisdanieldc/dbt/actions/workflows/dbt_checks.yml)
+
 This project turns messy sales data into clean tables that are ready for reporting. It uses dbt with
 the medallion design: **bronze** (raw copy), **silver** (cleaned) and **gold** (ready to report on).
 
