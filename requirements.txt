@@ -1,6 +1,9 @@
 dbt-core>=1.12,<1.13
+# Lets dbt talk to Databricks
 dbt-databricks>=1.13,<1.14
+# Lets dbt run on your own computer
 dbt-duckdb>=1.12,<1.13
-pandas>=2.2
+# Table handling inside the Python model
+pandas>=2.2,<4
 # Used by the Python model silver_sale_holidays. Keep in step with the version in that model.
 holidays==0.111
