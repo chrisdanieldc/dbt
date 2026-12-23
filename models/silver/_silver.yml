@@ -91,6 +91,13 @@ models:
           - accepted_values:
               arguments:
                 values: [online, store]
+      - name: payment_method
+        description: How the customer paid.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [card, paypal, gift_card]
       - name: updated_at
         description: When the sale last changed. Used to find new and changed rows.
         data_tests: [not_null]
