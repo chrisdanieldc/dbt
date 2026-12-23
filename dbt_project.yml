@@ -2,6 +2,7 @@ name: sales_medallion
 version: "1.0.0"
 config-version: 2
 profile: sales_medallion
+require-dbt-version: [">=1.12.0", "<1.13.0"]
 
 model-paths: ["models"]
 seed-paths: ["seeds"]
