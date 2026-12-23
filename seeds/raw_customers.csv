@@ -1,106 +1,127 @@
 customer_id,first_name,last_name,email,country,city,segment,signup_date,updated_at
-1,EMMA,khan,emma.khan1@example.com,GB,London,business,2024-08-13,2024-08-13 00:00:00
-2, Lucas ,Muller,LUCAS.MULLER2@EXAMPLE.COM,DE,Berlin,BUSINESS,2024-08-17,2024-08-17 00:00:00
-3,Omar,Muller,OMAR.MULLER3@EXAMPLE.COM,canada ,Vancouver,business,2024-06-12,2024-06-12 00:00:00
-4, Ravi ,Muller,RAVI.MULLER4@EXAMPLE.COM,CA,Toronto,consumer,2024-06-22,2024-06-22 00:00:00
-5,Mia,smith,MIA.SMITH5@EXAMPLE.COM,CA,Vancouver,consumer,2024-11-12,2024-11-12 00:00:00
-6,Ravi,Brown,ravi.brown6@example.com,United Kingdom,Leeds,consumer,2024-05-22,2024-05-22 00:00:00
-7,AVA,Martin,AVA.MARTIN7@EXAMPLE.COM,uk,London,BUSINESS,2024-09-08,2024-09-08 00:00:00
-8,LUCAS,martin,LUCAS.MARTIN8@EXAMPLE.COM,Germany,Munich,consumer,2024-01-07,2024-01-07 00:00:00
-9,NOAH,Lee,NOAH.LEE9@EXAMPLE.COM,canada ,Toronto,consumer,2024-08-14,2024-08-14 00:00:00
-10, Sofia ,brown,sofia.brown10@example.com,Germany,Berlin,consumer,2024-08-31,2024-08-31 00:00:00
-11, Zoe ,rossi,zoe.rossi11@example.com,CA,Toronto,BUSINESS,2024-03-30,2024-03-30 00:00:00
-12,MIA,silva,MIA.SILVA12@EXAMPLE.COM,canada ,Toronto,consumer,2024-01-22,2024-01-22 00:00:00
-13, Emma ,muller,emma.muller13@example.com,Germany,Munich,Consumer,2024-06-02,2024-06-02 00:00:00
-14,OMAR,brown,omar.brown14@example.com,United States,Austin,business,2024-03-02,2024-03-02 00:00:00
-15, Ravi ,lee,ravi.lee15@example.com,canada ,Toronto,business,2024-05-12,2024-05-12 00:00:00
-16,SOFIA,jones,sofia.jones16@example.com,usa,New York,consumer,2024-03-15,2024-03-15 00:00:00
-17,MIA,Khan,MIA.KHAN17@EXAMPLE.COM,canada ,Toronto,Consumer,2024-11-21,2024-11-21 00:00:00
-18,SOFIA,garcia,SOFIA.GARCIA18@EXAMPLE.COM,uk,Leeds,consumer,2024-10-05,2024-10-05 00:00:00
-19,Ava,Jones,AVA.JONES19@EXAMPLE.COM,Germany,Munich,BUSINESS,2024-03-14,2024-03-14 00:00:00
-20,Lucas,Muller,lucas.muller20@example.com,United States,Austin,consumer,2024-04-21,2024-04-21 00:00:00
-20,Lucas,Muller,lucas.muller20@example.com,United States,Chicago,consumer,2024-04-21,2025-01-01 00:00:00
-21,Omar,garcia,OMAR.GARCIA21@EXAMPLE.COM,usa,Austin,business,2024-03-08,2024-03-08 00:00:00
-22, Sofia ,lee,sofia.lee22@example.com,DE,Berlin,Consumer,2024-03-29,2024-03-29 00:00:00
-23,Sofia,Brown,sofia.brown23@example.com,Germany,Berlin,consumer,2024-03-05,2024-03-05 00:00:00
-24,Emma,Lee,emma.lee24@example.com,CA,Vancouver,consumer,2024-01-22,2024-01-22 00:00:00
-25, Mia ,Smith,mia.smith25@example.com,US,Austin,Consumer,2024-06-03,2024-06-03 00:00:00
-26,RAVI,Brown,ravi.brown26@example.com,GB,Leeds,business,2024-12-09,2024-12-09 00:00:00
-27, Lucas ,Muller,lucas.muller27@example.com,United Kingdom,London,Consumer,2024-09-15,2024-09-15 00:00:00
-28,Noah,Rossi,noah.rossi28@example.com,United Kingdom,Leeds,business,2024-10-02,2024-10-02 00:00:00
-29,Ravi,Muller,RAVI.MULLER29@EXAMPLE.COM,canada ,Vancouver,Consumer,2024-12-10,2024-12-10 00:00:00
-30,AVA,Brown,AVA.BROWN30@EXAMPLE.COM,CA,Toronto,BUSINESS,2024-02-27,2024-02-27 00:00:00
-31,LUCAS,rossi,lucas.rossi31@example.com,usa,Chicago,BUSINESS,2024-02-12,2024-02-12 00:00:00
-32, Ravi ,rossi,RAVI.ROSSI32@EXAMPLE.COM,canada ,Toronto,consumer,2024-04-25,2024-04-25 00:00:00
-33, Omar ,khan,omar.khan33@example.com,uk,Leeds,consumer,2024-01-07,2024-01-07 00:00:00
-34, Liam ,Muller,liam.muller34@example.com,CA,Vancouver,Consumer,2024-07-24,2024-07-24 00:00:00
-35,Lucas,brown,LUCAS.BROWN35@EXAMPLE.COM,canada ,Vancouver,BUSINESS,2024-03-03,2024-03-03 00:00:00
-36, Lucas ,lee,lucas.lee36@example.com,canada ,Toronto,consumer,2024-09-05,2024-09-05 00:00:00
-37, Mia ,Lee,mia.lee37@example.com,CA,Toronto,consumer,2024-04-28,2024-04-28 00:00:00
-38, Omar ,smith,omar.smith38@example.com,uk,London,consumer,2024-07-14,2024-07-14 00:00:00
-39,AVA,lee,AVA.LEE39@EXAMPLE.COM,canada ,Vancouver,consumer,2024-04-13,2024-04-13 00:00:00
-40,EMMA,martin,EMMA.MARTIN40@EXAMPLE.COM,usa,Chicago,consumer,2024-07-15,2024-07-15 00:00:00
-40,EMMA,martin,EMMA.MARTIN40@EXAMPLE.COM,usa,New York,consumer,2024-07-15,2025-01-01 00:00:00
-41,Sofia,silva,SOFIA.SILVA41@EXAMPLE.COM,DE,Munich,BUSINESS,2024-12-27,2024-12-27 00:00:00
-42, Omar ,garcia,OMAR.GARCIA42@EXAMPLE.COM,CA,Toronto,BUSINESS,2024-12-03,2024-12-03 00:00:00
-43, Mia ,lee,MIA.LEE43@EXAMPLE.COM,canada ,Toronto,consumer,2024-11-11,2024-11-11 00:00:00
-44,RAVI,Smith,RAVI.SMITH44@EXAMPLE.COM,uk,London,BUSINESS,2024-07-06,2024-07-06 00:00:00
-45,Lucas,Khan,lucas.khan45@example.com,CA,Vancouver,consumer,2024-06-28,2024-06-28 00:00:00
-46,Liam,Rossi,LIAM.ROSSI46@EXAMPLE.COM,US,Chicago,BUSINESS,2024-06-21,2024-06-21 00:00:00
-47,Ravi,silva,ravi.silva47@example.com,canada ,Vancouver,BUSINESS,2024-05-16,2024-05-16 00:00:00
-48,Lucas,Jones,LUCAS.JONES48@EXAMPLE.COM,usa,Austin,business,2024-09-07,2024-09-07 00:00:00
-49,SOFIA,Jones,SOFIA.JONES49@EXAMPLE.COM,DE,Berlin,business,2024-07-05,2024-07-05 00:00:00
-50,MIA,Smith,mia.smith50@example.com,DE,Munich,business,2024-10-20,2024-10-20 00:00:00
-51,Liam,jones,liam.jones51@example.com,canada ,Vancouver,BUSINESS,2024-08-06,2024-08-06 00:00:00
-52,AVA,khan,AVA.KHAN52@EXAMPLE.COM,United Kingdom,London,consumer,2024-07-31,2024-07-31 00:00:00
-53, Ava ,muller,AVA.MULLER53@EXAMPLE.COM,canada ,Toronto,Consumer,2024-04-19,2024-04-19 00:00:00
-54,Lucas,lee,LUCAS.LEE54@EXAMPLE.COM,uk,Leeds,consumer,2024-05-03,2024-05-03 00:00:00
-55, Noah ,Martin,NOAH.MARTIN55@EXAMPLE.COM,DE,Munich,Consumer,2024-05-26,2024-05-26 00:00:00
-56,Liam,muller,LIAM.MULLER56@EXAMPLE.COM,uk,Leeds,BUSINESS,2024-01-15,2024-01-15 00:00:00
-57,Emma,Brown,EMMA.BROWN57@EXAMPLE.COM,uk,London,consumer,2024-05-19,2024-05-19 00:00:00
-58,OMAR,smith,omar.smith58@example.com,usa,Chicago,consumer,2024-02-12,2024-02-12 00:00:00
-59, Zoe ,Muller,ZOE.MULLER59@EXAMPLE.COM,uk,London,Consumer,2024-02-27,2024-02-27 00:00:00
-60, Ravi ,garcia,ravi.garcia60@example.com,Germany,Berlin,Consumer,2024-06-17,2024-06-17 00:00:00
-60, Ravi ,garcia,ravi.garcia60@example.com,Germany,Munich,Consumer,2024-06-17,2025-01-01 00:00:00
-61,SOFIA,brown,sofia.brown61@example.com,Germany,Munich,consumer,2024-08-13,2024-08-13 00:00:00
-62, Lucas ,Silva,LUCAS.SILVA62@EXAMPLE.COM,CA,Vancouver,BUSINESS,2024-08-31,2024-08-31 00:00:00
-63, Lucas ,Rossi,lucas.rossi63@example.com,United States,Austin,Consumer,2024-11-26,2024-11-26 00:00:00
-64, Mia ,silva,mia.silva64@example.com,CA,Vancouver,BUSINESS,2024-06-07,2024-06-07 00:00:00
-65,Emma,Martin,EMMA.MARTIN65@EXAMPLE.COM,DE,Berlin,BUSINESS,2024-06-03,2024-06-03 00:00:00
-66,Lucas,martin,LUCAS.MARTIN66@EXAMPLE.COM,United States,Chicago,business,2024-05-20,2024-05-20 00:00:00
-67,ZOE,Garcia,ZOE.GARCIA67@EXAMPLE.COM,uk,Leeds,BUSINESS,2024-12-23,2024-12-23 00:00:00
-68,EMMA,Smith,emma.smith68@example.com,uk,London,business,2024-11-18,2024-11-18 00:00:00
-69,Lucas,Jones,lucas.jones69@example.com,United States,Austin,BUSINESS,2024-02-26,2024-02-26 00:00:00
-70,LUCAS,Lee,LUCAS.LEE70@EXAMPLE.COM,canada ,Toronto,consumer,2024-03-09,2024-03-09 00:00:00
-71,ZOE,Khan,zoe.khan71@example.com,GB,London,consumer,2024-07-20,2024-07-20 00:00:00
-72,Omar,Brown,OMAR.BROWN72@EXAMPLE.COM,Germany,Munich,Consumer,2024-12-25,2024-12-25 00:00:00
-73,Liam,Khan,LIAM.KHAN73@EXAMPLE.COM,uk,Leeds,consumer,2024-10-17,2024-10-17 00:00:00
-74,NOAH,brown,NOAH.BROWN74@EXAMPLE.COM,GB,Leeds,Consumer,2024-05-16,2024-05-16 00:00:00
-75,Ravi,brown,ravi.brown75@example.com,Germany,Berlin,consumer,2024-12-12,2024-12-12 00:00:00
-76,MIA,Rossi,MIA.ROSSI76@EXAMPLE.COM,United Kingdom,Leeds,consumer,2024-11-12,2024-11-12 00:00:00
-77, Emma ,lee,emma.lee77@example.com,United Kingdom,Leeds,BUSINESS,2024-06-14,2024-06-14 00:00:00
-78, Ravi ,Rossi,ravi.rossi78@example.com,usa,New York,BUSINESS,2024-02-18,2024-02-18 00:00:00
-79,LUCAS,jones,LUCAS.JONES79@EXAMPLE.COM,usa,Austin,business,2024-01-03,2024-01-03 00:00:00
-80,Sofia,silva,sofia.silva80@example.com,United States,Chicago,business,2024-10-24,2024-10-24 00:00:00
-80,Sofia,silva,sofia.silva80@example.com,United States,Austin,business,2024-10-24,2025-01-01 00:00:00
-81, Sofia ,garcia,sofia.garcia81@example.com,Germany,Berlin,business,2024-12-29,2024-12-29 00:00:00
-82, Emma ,muller,EMMA.MULLER82@EXAMPLE.COM,canada ,Vancouver,business,2024-05-23,2024-05-23 00:00:00
-83,AVA,khan,ava.khan83@example.com,canada ,Toronto,Consumer,2024-03-25,2024-03-25 00:00:00
-84,Sofia,smith,SOFIA.SMITH84@EXAMPLE.COM,GB,Leeds,BUSINESS,2024-04-03,2024-04-03 00:00:00
-85,LIAM,lee,LIAM.LEE85@EXAMPLE.COM,usa,New York,Consumer,2024-08-14,2024-08-14 00:00:00
-86,LIAM,Khan,liam.khan86@example.com,United States,Austin,business,2024-04-14,2024-04-14 00:00:00
-87,Ravi,Jones,RAVI.JONES87@EXAMPLE.COM,GB,London,BUSINESS,2024-10-25,2024-10-25 00:00:00
-88, Liam ,Khan,LIAM.KHAN88@EXAMPLE.COM,usa,Austin,consumer,2024-05-25,2024-05-25 00:00:00
-89,LUCAS,muller,LUCAS.MULLER89@EXAMPLE.COM,United States,Chicago,consumer,2024-02-11,2024-02-11 00:00:00
-90, Lucas ,Smith,lucas.smith90@example.com,CA,Vancouver,business,2024-06-15,2024-06-15 00:00:00
-91,EMMA,garcia,emma.garcia91@example.com,CA,Vancouver,consumer,2024-02-17,2024-02-17 00:00:00
-92,EMMA,brown,emma.brown92@example.com,GB,Leeds,BUSINESS,2024-07-17,2024-07-17 00:00:00
-93, Zoe ,Rossi,ZOE.ROSSI93@EXAMPLE.COM,United Kingdom,London,BUSINESS,2024-07-02,2024-07-02 00:00:00
-94, Omar ,martin,omar.martin94@example.com,canada ,Vancouver,Consumer,2024-05-17,2024-05-17 00:00:00
-95, Zoe ,martin,ZOE.MARTIN95@EXAMPLE.COM,United States,New York,Consumer,2024-01-21,2024-01-21 00:00:00
-96,OMAR,silva,omar.silva96@example.com,usa,Chicago,Consumer,2024-05-28,2024-05-28 00:00:00
-97,SOFIA,rossi,sofia.rossi97@example.com,United Kingdom,London,consumer,2024-09-24,2024-09-24 00:00:00
-98,Ava,garcia,AVA.GARCIA98@EXAMPLE.COM,canada ,Vancouver,consumer,2024-07-30,2024-07-30 00:00:00
-99,AVA,Smith,ava.smith99@example.com,usa,New York,consumer,2024-12-04,2024-12-04 00:00:00
-100, Zoe ,rossi,ZOE.ROSSI100@EXAMPLE.COM,Germany,Munich,Consumer,2024-10-27,2024-10-27 00:00:00
-100, Zoe ,rossi,ZOE.ROSSI100@EXAMPLE.COM,Germany,Berlin,Consumer,2024-10-27,2025-01-01 00:00:00
+1, Omar ,silva,OMAR.SILVA1@EXAMPLE.COM,Germany,Berlin,BUSINESS,2024-03-26,2024-03-26 00:00:00
+2,LIAM,Silva,LIAM.SILVA2@EXAMPLE.COM,United Kingdom,Leeds,Consumer,2024-05-27,2024-05-27 00:00:00
+3,RAVI,garcia,ravi.garcia3@example.com,United States,Chicago,Consumer,2024-10-30,2024-10-30 00:00:00
+4,LUCAS,garcia,LUCAS.GARCIA4@EXAMPLE.COM,DE,Munich,BUSINESS,2024-09-15,2024-09-15 00:00:00
+5, Mia ,Jones,mia.jones5@example.com,CA,Vancouver,Consumer,2024-12-09,2024-12-09 00:00:00
+6, Omar ,Rossi,omar.rossi6@example.com,canada ,Vancouver,Consumer,2024-10-16,2024-10-16 00:00:00
+7,NOAH,muller,noah.muller7@example.com,Deutschland,Berlin,BUSINESS,2024-08-10,2024-08-10 00:00:00
+8, Mia ,Rossi,MIA.ROSSI8@EXAMPLE.COM,GB,London,Consumer,2024-05-11,2024-05-11 00:00:00
+9,NOAH,smith,NOAH.SMITH9@EXAMPLE.COM,uk,London,Consumer,2024-06-07,2024-06-07 00:00:00
+10,SOFIA,rossi,sofia.rossi10@example.com,United Kingdom,London,BUSINESS,2024-01-15,2024-01-15 00:00:00
+11, Emma ,smith,emma.smith11@example.com,United States,Chicago,consumer,2024-06-09,2024-06-09 00:00:00
+12, Zoe ,Muller,ZOE.MULLER12@EXAMPLE.COM,uk,London,Consumer,2024-02-27,2024-02-27 00:00:00
+13, Ravi ,garcia,ravi.garcia13@example.com,Germany,Berlin,Consumer,2024-06-17,2024-06-17 00:00:00
+14,LIAM,muller,LIAM.MULLER14@EXAMPLE.COM,United Kingdom,London,BUSINESS,2024-05-20,2024-05-20 00:00:00
+15, Ava ,khan,AVA.KHAN15@EXAMPLE.COM,usa,Chicago,Consumer,2024-06-11,2024-06-11 00:00:00
+16,Lucas,Lee,lucas.lee16@example.com,Deutschland,Berlin,business,2024-06-06,2024-06-06 00:00:00
+17, Ava ,martin,ava.martin17@example.com,Deutschland,Berlin,BUSINESS,2024-11-23,2024-11-23 00:00:00
+18,ZOE,Smith,zoe.smith18@example.com,canada ,Toronto,Consumer,2024-05-10,2024-05-10 00:00:00
+19,OMAR,Khan,OMAR.KHAN19@EXAMPLE.COM,canada ,Vancouver,business,2024-01-18,2024-01-18 00:00:00
+20,ZOE,Garcia,ZOE.GARCIA20@EXAMPLE.COM,uk,Leeds,BUSINESS,2024-12-23,2024-12-23 00:00:00
+20,ZOE,Garcia,ZOE.GARCIA20@EXAMPLE.COM,uk,London,BUSINESS,2024-12-23,2025-01-01 00:00:00
+21,Emma,Muller,EMMA.MULLER21@EXAMPLE.COM,CA,Vancouver,business,2024-11-24,2024-11-24 00:00:00
+22,Ravi,Garcia,RAVI.GARCIA22@EXAMPLE.COM,U.S.,Chicago,BUSINESS,2024-03-21,2024-03-21 00:00:00
+23, Sofia ,rossi,SOFIA.ROSSI23@EXAMPLE.COM,GB,London,BUSINESS,2024-12-17,2024-12-17 00:00:00
+24, Lucas ,Muller,lucas.muller24@example.com,CA,Toronto,consumer,2024-07-12,2024-07-12 00:00:00
+25,Omar,Brown,OMAR.BROWN25@EXAMPLE.COM,Deutschland,Munich,business,2024-12-25,2024-12-25 00:00:00
+26, Sofia ,Garcia,sofia.garcia26@example.com,Deutschland,Munich,BUSINESS,2024-03-28,2024-03-28 00:00:00
+27,Omar,Garcia,OMAR.GARCIA27@EXAMPLE.COM,uk,Leeds,BUSINESS,2024-12-31,2024-12-31 00:00:00
+28,Sofia,martin,sofia.martin28@example.com,uk,London,BUSINESS,2024-11-03,2024-11-03 00:00:00
+29,Sofia,smith,sofia.smith29@example.com,Germany,Munich,consumer,2024-05-14,2024-05-14 00:00:00
+30, Emma ,lee,emma.lee30@example.com,United Kingdom,Leeds,BUSINESS,2024-06-14,2024-06-14 00:00:00
+31, Ravi ,Rossi,ravi.rossi31@example.com,U.S.,New York,BUSINESS,2024-02-18,2024-02-18 00:00:00
+32,LUCAS,jones,LUCAS.JONES32@EXAMPLE.COM,United States,Austin,business,2024-01-03,2024-01-03 00:00:00
+33,Sofia,silva,sofia.silva33@example.com,United States,Chicago,BUSINESS,2024-10-24,2024-10-24 00:00:00
+34, Sofia ,garcia,sofia.garcia34@example.com,Germany,Berlin,business,2024-12-29,2024-12-29 00:00:00
+35, Emma ,muller,EMMA.MULLER35@EXAMPLE.COM,canada ,Vancouver,business,2024-05-23,2024-05-23 00:00:00
+36,AVA,khan,ava.khan36@example.com,canada ,Toronto,Consumer,2024-03-25,2024-03-25 00:00:00
+37,Sofia,smith,SOFIA.SMITH37@EXAMPLE.COM,GB,Leeds,BUSINESS,2024-04-03,2024-04-03 00:00:00
+38,LIAM,lee,LIAM.LEE38@EXAMPLE.COM,United States,New York,Consumer,2024-08-14,2024-08-14 00:00:00
+39,LIAM,Khan,liam.khan39@example.com,U.S.,Austin,Consumer,2024-04-14,2024-04-14 00:00:00
+40,Ravi,Smith,RAVI.SMITH40@EXAMPLE.COM,United Kingdom,London,business,2024-08-01,2024-08-01 00:00:00
+40,Ravi,Smith,RAVI.SMITH40@EXAMPLE.COM,United Kingdom,Leeds,business,2024-08-01,2025-01-01 00:00:00
+41, Mia ,Garcia,MIA.GARCIA41@EXAMPLE.COM,CA,Toronto,consumer,2024-07-10,2024-07-10 00:00:00
+42,OMAR,Lee,OMAR.LEE42@EXAMPLE.COM,CA,Vancouver,business,2024-11-17,2024-11-17 00:00:00
+43, Ravi ,muller,RAVI.MULLER43@EXAMPLE.COM,GB,London,BUSINESS,2024-01-25,2024-01-25 00:00:00
+44,Liam,martin,liam.martin44@example.com,DE,Berlin,Consumer,2024-04-01,2024-04-01 00:00:00
+45, Zoe ,Martin,zoe.martin45@example.com,Germany,Munich,BUSINESS,2024-11-27,2024-11-27 00:00:00
+46, Mia ,Jones,MIA.JONES46@EXAMPLE.COM,United Kingdom,London,BUSINESS,2024-07-02,2024-07-02 00:00:00
+47, Omar ,martin,omar.martin47@example.com,canada ,Vancouver,Consumer,2024-05-17,2024-05-17 00:00:00
+48, Zoe ,martin,ZOE.MARTIN48@EXAMPLE.COM,usa,Austin,Consumer,2024-01-21,2024-01-21 00:00:00
+49,OMAR,silva,omar.silva49@example.com,United States,Chicago,Consumer,2024-05-28,2024-05-28 00:00:00
+50,SOFIA,rossi,sofia.rossi50@example.com,United Kingdom,London,consumer,2024-09-24,2024-09-24 00:00:00
+51,Ava,garcia,AVA.GARCIA51@EXAMPLE.COM,canada ,Vancouver,consumer,2024-07-30,2024-07-30 00:00:00
+52,AVA,Smith,ava.smith52@example.com,United States,New York,consumer,2024-12-04,2024-12-04 00:00:00
+53, Zoe ,rossi,ZOE.ROSSI53@EXAMPLE.COM,Deutschland,Munich,business,2024-10-27,2024-10-27 00:00:00
+54, Sofia ,brown,sofia.brown54@example.com,uk,London,consumer,2024-02-10,2024-02-10 00:00:00
+55, Zoe ,garcia,ZOE.GARCIA55@EXAMPLE.COM,United States,Austin,BUSINESS,2024-03-28,2024-03-28 00:00:00
+56, Mia ,jones,MIA.JONES56@EXAMPLE.COM,DE,Berlin,Consumer,2024-12-19,2024-12-19 00:00:00
+57, Emma ,Brown,emma.brown57@example.com,usa,Chicago,Consumer,2024-01-09,2024-01-09 00:00:00
+58,NOAH,martin,noah.martin58@example.com,uk,Leeds,consumer,2024-02-14,2024-02-14 00:00:00
+59,LIAM,muller,LIAM.MULLER59@EXAMPLE.COM,GB,Leeds,Consumer,2024-12-25,2024-12-25 00:00:00
+60,NOAH,Rossi,noah.rossi60@example.com,canada ,Vancouver,BUSINESS,2024-01-27,2024-01-27 00:00:00
+60,NOAH,Rossi,noah.rossi60@example.com,canada ,Toronto,BUSINESS,2024-01-27,2025-01-01 00:00:00
+61, Emma ,lee,emma.lee61@example.com,CA,Toronto,BUSINESS,2024-09-05,2024-09-05 00:00:00
+62, Ravi ,khan,RAVI.KHAN62@EXAMPLE.COM,US,Chicago,business,2024-05-17,2024-05-17 00:00:00
+63,OMAR,Martin,OMAR.MARTIN63@EXAMPLE.COM,U.S.,Chicago,Consumer,2024-03-23,2024-03-23 00:00:00
+64, Ava ,brown,ava.brown64@example.com,Germany,Munich,BUSINESS,2024-11-04,2024-11-04 00:00:00
+65,Lucas,lee,lucas.lee65@example.com,United Kingdom,Leeds,Consumer,2024-11-14,2024-11-14 00:00:00
+66,SOFIA,Brown,SOFIA.BROWN66@EXAMPLE.COM,uk,Leeds,Consumer,2024-11-06,2024-11-06 00:00:00
+67,NOAH,silva,NOAH.SILVA67@EXAMPLE.COM,usa,New York,consumer,2024-01-10,2024-01-10 00:00:00
+68, Liam ,Khan,liam.khan68@example.com,CA,Vancouver,business,2024-02-28,2024-02-28 00:00:00
+69,LUCAS,Khan,lucas.khan69@example.com,US,Chicago,BUSINESS,2024-10-12,2024-10-12 00:00:00
+70,Liam,Garcia,liam.garcia70@example.com,US,New York,business,2024-10-14,2024-10-14 00:00:00
+71,SOFIA,Rossi,sofia.rossi71@example.com,canada ,Vancouver,Consumer,2024-09-16,2024-09-16 00:00:00
+72,Liam,Brown,LIAM.BROWN72@EXAMPLE.COM,canada ,Vancouver,Consumer,2024-07-31,2024-07-31 00:00:00
+73,LIAM,Rossi,liam.rossi73@example.com,Deutschland,Munich,Consumer,2024-07-31,2024-07-31 00:00:00
+74,SOFIA,martin,sofia.martin74@example.com,canada ,Toronto,consumer,2024-07-28,2024-07-28 00:00:00
+75,AVA,garcia,ava.garcia75@example.com,United States,New York,BUSINESS,2024-06-22,2024-06-22 00:00:00
+76, Emma ,muller,EMMA.MULLER76@EXAMPLE.COM,United States,Austin,business,2024-11-19,2024-11-19 00:00:00
+77, Lucas ,Khan,LUCAS.KHAN77@EXAMPLE.COM,United States,Austin,Consumer,2024-05-23,2024-05-23 00:00:00
+78,AVA,jones,ava.jones78@example.com,canada ,Toronto,consumer,2024-12-23,2024-12-23 00:00:00
+79, Ava ,khan,ava.khan79@example.com,CA,Vancouver,business,2024-03-05,2024-03-05 00:00:00
+80, Sofia ,smith,sofia.smith80@example.com,U.S.,Austin,BUSINESS,2024-10-03,2024-10-03 00:00:00
+80, Sofia ,smith,sofia.smith80@example.com,U.S.,New York,BUSINESS,2024-10-03,2025-01-01 00:00:00
+81, Emma ,khan,emma.khan81@example.com,DE,Berlin,BUSINESS,2024-11-17,2024-11-17 00:00:00
+82,MIA,Jones,mia.jones82@example.com,U.S.,Chicago,business,2024-08-20,2024-08-20 00:00:00
+83, Ravi ,Muller,ravi.muller83@example.com,canada ,Toronto,business,2024-09-23,2024-09-23 00:00:00
+84,OMAR,garcia,omar.garcia84@example.com,GB,London,BUSINESS,2024-12-30,2024-12-30 00:00:00
+85,Sofia,lee,SOFIA.LEE85@EXAMPLE.COM,United Kingdom,Leeds,business,2024-08-16,2024-08-16 00:00:00
+86, Ravi ,lee,RAVI.LEE86@EXAMPLE.COM,CA,Toronto,Consumer,2024-08-13,2024-08-13 00:00:00
+87, Omar ,Lee,omar.lee87@example.com,uk,Leeds,consumer,2024-12-26,2024-12-26 00:00:00
+88, Sofia ,silva,sofia.silva88@example.com,DE,Munich,business,2024-03-01,2024-03-01 00:00:00
+89,EMMA,silva,EMMA.SILVA89@EXAMPLE.COM,uk,Leeds,BUSINESS,2024-03-01,2024-03-01 00:00:00
+90,EMMA,Muller,EMMA.MULLER90@EXAMPLE.COM,uk,London,Consumer,2024-10-28,2024-10-28 00:00:00
+91,OMAR,Smith,omar.smith91@example.com,United States,Chicago,business,2024-10-07,2024-10-07 00:00:00
+92,RAVI,Lee,ravi.lee92@example.com,Deutschland,Munich,BUSINESS,2024-07-12,2024-07-12 00:00:00
+93, Omar ,muller,OMAR.MULLER93@EXAMPLE.COM,DE,Munich,business,2024-02-15,2024-02-15 00:00:00
+94, Ava ,Smith,ava.smith94@example.com,CA,Vancouver,consumer,2024-05-22,2024-05-22 00:00:00
+95, Ava ,Garcia,ava.garcia95@example.com,uk,London,consumer,2024-11-12,2024-11-12 00:00:00
+96,Ava,Muller,AVA.MULLER96@EXAMPLE.COM,US,Austin,business,2024-05-20,2024-05-20 00:00:00
+97,Zoe,jones,ZOE.JONES97@EXAMPLE.COM,usa,Chicago,consumer,2024-09-08,2024-09-08 00:00:00
+98,Ava,Khan,ava.khan98@example.com,CA,Vancouver,Consumer,2024-05-11,2024-05-11 00:00:00
+99,SOFIA,rossi,sofia.rossi99@example.com,US,Austin,business,2024-03-19,2024-03-19 00:00:00
+100,SOFIA,Smith,SOFIA.SMITH100@EXAMPLE.COM,usa,Chicago,business,2024-06-01,2024-06-01 00:00:00
+100,SOFIA,Smith,SOFIA.SMITH100@EXAMPLE.COM,usa,Austin,business,2024-06-01,2025-01-01 00:00:00
+101,Zoe,Garcia,ZOE.GARCIA101@EXAMPLE.COM,United States,New York,business,2024-04-13,2024-04-13 00:00:00
+102,EMMA,Khan,EMMA.KHAN102@EXAMPLE.COM,CA,Vancouver,Consumer,2024-10-10,2024-10-10 00:00:00
+103, Emma ,Rossi,EMMA.ROSSI103@EXAMPLE.COM,United States,Chicago,consumer,2024-05-06,2024-05-06 00:00:00
+104, Ava ,Brown,ava.brown104@example.com,United Kingdom,Leeds,BUSINESS,2024-07-10,2024-07-10 00:00:00
+105,EMMA,Smith,emma.smith105@example.com,CA,Vancouver,business,2024-11-13,2024-11-13 00:00:00
+106, Ravi ,Rossi,RAVI.ROSSI106@EXAMPLE.COM,CA,Toronto,consumer,2024-06-28,2024-06-28 00:00:00
+107,Mia,Garcia,MIA.GARCIA107@EXAMPLE.COM,canada ,Toronto,business,2024-12-23,2024-12-23 00:00:00
+108,Lucas,rossi,LUCAS.ROSSI108@EXAMPLE.COM,CA,Vancouver,business,2024-05-19,2024-05-19 00:00:00
+109,EMMA,Muller,emma.muller109@example.com,usa,Chicago,BUSINESS,2024-11-07,2024-11-07 00:00:00
+110, Zoe ,Silva,zoe.silva110@example.com,United States,Austin,consumer,2024-11-28,2024-11-28 00:00:00
+111,Lucas,Martin,lucas.martin111@example.com,Germany,Munich,Consumer,2024-07-17,2024-07-17 00:00:00
+112,OMAR,smith,omar.smith112@example.com,GB,Leeds,Consumer,2024-01-11,2024-01-11 00:00:00
+113,NOAH,lee,noah.lee113@example.com,DE,Berlin,BUSINESS,2024-01-19,2024-01-19 00:00:00
+114, Liam ,Rossi,liam.rossi114@example.com,CA,Toronto,consumer,2024-03-28,2024-03-28 00:00:00
+115, Sofia ,rossi,sofia.rossi115@example.com,United Kingdom,London,business,2024-09-24,2024-09-24 00:00:00
+116, Ava ,Lee,AVA.LEE116@EXAMPLE.COM,United States,Chicago,business,2024-08-06,2024-08-06 00:00:00
+117,LIAM,Silva,liam.silva117@example.com,CA,Vancouver,BUSINESS,2024-09-10,2024-09-10 00:00:00
+118,AVA,Lee,AVA.LEE118@EXAMPLE.COM,DE,Berlin,Consumer,2024-01-03,2024-01-03 00:00:00
+119,Zoe,garcia,ZOE.GARCIA119@EXAMPLE.COM,GB,London,consumer,2024-04-10,2024-04-10 00:00:00
+120, Omar ,martin,OMAR.MARTIN120@EXAMPLE.COM,usa,New York,BUSINESS,2024-10-30,2024-10-30 00:00:00
+120, Omar ,martin,OMAR.MARTIN120@EXAMPLE.COM,usa,Chicago,BUSINESS,2024-10-30,2025-01-01 00:00:00
